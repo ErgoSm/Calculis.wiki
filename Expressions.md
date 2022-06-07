@@ -1,4 +1,3 @@
-# Expressions
 When creating a calculated element, arithmetic expressions, logical expressions and functions can be used. All these components can interact with each other in an intuitive way.
 ## Arithmetic expressions
 They include addition, subtraction, multiplication and division operations. In general , an arithmetic operation consists of two operands and one operator:
