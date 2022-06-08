@@ -1,4 +1,4 @@
-Temporal functions include a time component when calculating the result of a function. To work with its previous values in addition to the current value of the argument, they contain a cache of the argument with a time stamp. Time quantization is performed in whole instance of the **CalculisMechanism** by calling the _Iterate()_ function:
+Temporal functions include a time component when calculating the result of a function. To work with its previous values in addition to the current value of the argument, they contain a cache of the argument with a time stamp. Time quantization is performed in whole instance of the **CalculisEngine** by calling the _Iterate()_ function:
 ```csharp
 var items = new List<IValueItem>();
 var i1 = new DataItem("i1", 3);
